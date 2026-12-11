@@ -13,7 +13,7 @@ Transport: Streamable HTTP. Configure the header `Authorization: Bearer <judge t
 The service uses per-user demo tokens; each identity has its own trip ledger. Travel participants Maya, Leo and Ava are fictional people in the sample, not MCP login accounts.
 
 <!-- JUDGE_ACCESS_START -->
-Judge tokens expire **2026-12-16 00:00 UTC**. Use one per judge; all are scoped to this fictional Sandbox demo.
+Judge tokens expire at **2026-12-24 00:00 UTC (08:00 UTC+8)**. Each token is scoped to this fictional Sandbox demo. Use one per judge.
 
 - Judge A: `ehD_nol6MdeYYARGRsqG_K5fmdJu0iMQsh8NjV15Crk`
 - Judge B: `ENJDl_9Z9SqVcrjE5GM9rQCYZp-M238vUjJdh3M3XPo`
